@@ -91,7 +91,7 @@ from unfazed.http import JsonResponse
 
 def fetch_exchange_rate(base: str, target: str) -> float:
     import urllib.request, json
-    url = f"https://api.exchangerate.host/latest?base={base}&symbols={target}"
+    url = f"https://allratestoday.com/api/compat/exchangerate-host/latest?base={base}&symbols={target}"
     resp = urllib.request.urlopen(url)
     data = json.loads(resp.read())
     return data["rates"][target]
